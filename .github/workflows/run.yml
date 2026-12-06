@@ -2,6 +2,10 @@ name: run
 on:
   workflow_dispatch:
 
+permissions:
+  actions: write
+  contents: read
+
 concurrency:
   group: bgmi
   cancel-in-progress: false
@@ -13,12 +17,12 @@ jobs:
       ids: ${{ steps.g.outputs.ids }}
     steps:
       - id: g
-        run: echo "ids=$(python3 -c 'import json;print(json.dumps(list(range(1,21))))')" >> $GITHUB_OUTPUT
+        run: echo "ids=$(python3 -c 'import json;print(json.dumps(list(range(1,31))))')" >> $GITHUB_OUTPUT
 
   fire:
     needs: gen
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       max-parallel: 20
@@ -30,6 +34,10 @@ jobs:
           sudo sysctl -w net.core.wmem_max=134217728
           sudo sysctl -w net.core.rmem_max=134217728
           sudo sysctl -w net.ipv4.udp_mem="102400 873800 134217728"
-      - run: |
-          sleep $(( (${{ matrix.id }} - 1) * 15 ))
-          python3 bgmi.py
+      - run: python3 bgmi.py
+      - if: matrix.id == 1
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 3
+          gh workflow run run.yml --ref ${{ github.ref_name }}
