@@ -8,32 +8,187 @@ jobs:
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v3
-      - run: python3 bgmi.py
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          sudo sysctl -w net.core.rmem_max=134217728
+          sudo sysctl -w net.ipv4.udp_mem="102400 873800 134217728"
+          python3 bgmi.py
 
   fire2:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v3
-      - run: python3 bgmi.py
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          sudo sysctl -w net.core.rmem_max=134217728
+          sudo sysctl -w net.ipv4.udp_mem="102400 873800 134217728"
+          python3 bgmi.py
 
   fire3:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v3
-      - run: python3 bgmi.py
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          sudo sysctl -w net.core.rmem_max=134217728
+          sudo sysctl -w net.ipv4.udp_mem="102400 873800 134217728"
+          python3 bgmi.py
 
   fire4:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v3
-      - run: python3 bgmi.py
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          sudo sysctl -w net.core.rmem_max=134217728
+          sudo sysctl -w net.ipv4.udp_mem="102400 873800 134217728"
+          python3 bgmi.py
 
   fire5:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v3
-      - run: python3 bgmi.py
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          sudo sysctl -w net.core.rmem_max=134217728
+          sudo sysctl -w net.ipv4.udp_mem="102400 873800 134217728"
+          python3 bgmi.py
+
+  fire6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire7:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire8:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire9:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire11:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire12:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire13:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire14:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire15:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire16:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire17:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire18:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire19:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
+
+  fire20:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v3
+      - run: |
+          sudo sysctl -w net.core.wmem_max=134217728
+          python3 bgmi.py
